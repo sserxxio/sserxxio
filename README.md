@@ -4,10 +4,10 @@ Estudiante de 4º de Ingeniería Informática. Desarrollador de software. Aspira
 
 ## 👾 Proyectos
 
-Estoy ahora mismito haciendo una aplicación para que dejes de usar el móvil tanto (tengo problemas con los reels).
-Se llama Slime Time, y en cuanto salga será el primer gacha de no hacer absolutamente nada.
+Estoy ahora mismito haciendo una aplicación para que dejes de usar el móvil tanto.
+Se llama Slime Time, y en cuanto salga será el primer gacha de no hacer nada.
 
-Después de este también tengo otros proyectinis por ahí perdidos, pero esos ya saldrán a la luz cuando sea la hora...
+Después de este también tengo otros proyectos por ahí perdidos, pero esos ya saldrán a la luz cuando sea la hora...
 
 También estoy escribiendo un documento sobre el diseño de videojuegos y me esta quedando to guapo, aquí lo teneís por si os interesa (aún esta WIP, asi que no confieis):
 ### ✨ [El Arte del Videojuego](https://docs.google.com/document/d/1bSr6IFCJQT63x1x_9kNnWqAkCf-cXtJTyKa4OdROYoU/edit?usp=sharing) ✨
